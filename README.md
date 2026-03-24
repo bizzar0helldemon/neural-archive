@@ -41,13 +41,23 @@ cd neural-archive
 .\install.ps1
 ```
 
+**High-res mode (Linux / macOS / WSL only):**
+```bash
+bash install.sh --highres
+```
+
+The high-res variant uses full Unicode box-drawing and block characters for richer terminal art. Only use this on terminals with proper Unicode support — WSL, macOS Terminal, most Linux terminals. Windows cmd/PowerShell should use the standard install.
+
 ### Manual install
 
-Copy `skill/SKILL.md` to `~/.claude/skills/brain-quest/SKILL.md`:
+Copy the skill file to `~/.claude/skills/brain-quest/SKILL.md`:
 
 ```bash
 mkdir -p ~/.claude/skills/brain-quest
+# Standard (works everywhere):
 cp skill/SKILL.md ~/.claude/skills/brain-quest/SKILL.md
+# High-res (Linux/macOS/WSL only):
+cp skill/SKILL-highres.md ~/.claude/skills/brain-quest/SKILL.md
 ```
 
 ## Play
